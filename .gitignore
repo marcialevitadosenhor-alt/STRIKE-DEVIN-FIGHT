@@ -1,0 +1,6 @@
+build/
+build-xbox/
+cmake-build-*/
+*.elf
+*.xex
+*.log
